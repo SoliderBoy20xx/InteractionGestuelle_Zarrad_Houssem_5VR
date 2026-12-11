@@ -1,0 +1,7 @@
+mediapipe>=1.2.3,<2
+opencv-python>=4.10
+numpy>=2.0
+pillow>=10
+scikit-learn>=1.5
+pyinstaller>=6
+

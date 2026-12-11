@@ -1,0 +1,3 @@
+The inspiration repository is sign-language-detector-python by Computer vision developer, distributed under the MIT License, copyright (c) 2023. The isolated prototype here is a new implementation and does not copy its source files.
+
+The MediaPipe task model is distributed by its upstream publisher. Consult the model card and linked repository for model-specific terms before redistribution.
